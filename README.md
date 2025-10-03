@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Image](https://github.com/user-attachments/assets/643932ee-2bde-43e5-8767-3cfbd9817b52)
+
 <!--
 **rahmiarsy/rahmiarsy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
